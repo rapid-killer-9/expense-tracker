@@ -1,0 +1,36 @@
+.expense-form,
+.expense-section {
+  background: #fff;
+  border: 1px solid #d7decd;
+  border-radius: 8px;
+}
+.expense-form { padding: 20px; }
+.form-grid { display: grid; gap: 14px; }
+label,
+.category-control {
+  display: grid;
+  font-size: 14px;
+  font-weight: 700;
+  gap: 7px;
+  text-align: left;
+}
+input,
+select {
+  background: #fbfcf8;
+  border: 1px solid #cbd4c1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: #172016;
+  font: inherit;
+  min-height: 42px;
+  padding: 9px 11px;
+  width: 100%;
+}
+input:focus,
+select:focus { border-color: #5a7f3d; outline: 3px solid rgba(90, 127, 61, .18); }
+button {
+  border: 0; border-radius: 6px; cursor: pointer; font: inherit;
+  font-weight: 700; min-height: 44px; padding: 10px 14px; width: 100%;
+}
+.expense-form > button { background: #31552a; color: #fff; margin-top: 18px; }
+button:disabled { cursor: not-allowed; opacity: .65; }

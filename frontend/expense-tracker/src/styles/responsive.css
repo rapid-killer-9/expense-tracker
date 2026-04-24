@@ -1,0 +1,38 @@
+.total-panel span,
+label span,
+.list-tools p,
+.expense-row p,
+.expense-row time { color: #66715f; }
+
+.error-message {
+  background: #fff2ef;
+  color: #9f2d19;
+  font-weight: 700;
+}
+
+.empty-state { color: #66715f; }
+
+@media (max-width: 840px) {
+  .app-shell {
+    padding: 18px 0;
+    width: min(100% - 24px, 640px);
+  }
+
+  .topbar,
+  .list-tools,
+  .filter-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .total-panel,
+  .list-tools label,
+  .list-tools .category-control { min-width: 0; text-align: left; width: auto; }
+
+  .workspace,
+  .expense-row { grid-template-columns: 1fr; }
+
+  .expense-row { gap: 6px; }
+  .expense-row time,
+  .expense-row span { text-align: left; }
+}

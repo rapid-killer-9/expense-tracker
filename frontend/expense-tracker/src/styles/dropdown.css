@@ -1,0 +1,40 @@
+.category-dropdown { position: relative; }
+
+.category-trigger {
+  align-items: center;
+  background: #fbfcf8;
+  border: 1px solid #cbd4c1;
+  color: #172016;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  min-height: 42px;
+  text-align: left;
+}
+
+.category-trigger:focus {
+  border-color: #5a7f3d;
+  outline: 3px solid rgba(90, 127, 61, .18);
+}
+
+.category-trigger span { color: #5a6b52; }
+
+.category-menu {
+  background: #fff;
+  border: 1px solid #cbd4c1;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(23, 32, 22, .14);
+  display: grid;
+  left: 0;
+  max-height: 240px;
+  overflow: auto;
+  padding: 6px;
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 10;
+}
+
+.category-menu button { background: transparent; color: #172016; min-height: 36px; text-align: left; }
+.category-menu button:hover,
+.category-menu button:focus { background: #eef4e8; outline: none; }

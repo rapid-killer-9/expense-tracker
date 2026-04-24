@@ -1,0 +1,37 @@
+.expense-section { overflow: hidden; }
+.list-tools {
+  align-items: end;
+  border-bottom: 1px solid #d7decd;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 20px;
+}
+.filter-controls {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+.list-tools label,
+.list-tools .category-control { width: 170px; }
+.expense-list { display: grid; }
+.expense-row {
+  align-items: center;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) 120px 120px;
+  min-height: 72px;
+  padding: 14px 20px;
+}
+
+.expense-row + .expense-row { border-top: 1px solid #edf0e8; }
+.expense-row strong,
+.expense-row span { color: #172016; }
+.expense-row p { margin: 3px 0 0; }
+.expense-row time,
+.expense-row span { text-align: right; }
+.expense-row span { font-weight: 800; }
+.error-message,
+.empty-state { margin: 0; padding: 28px 20px; }
